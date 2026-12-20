@@ -1,0 +1,35 @@
+# עו״ד ונוטריון בני חדד — Apache settings (OMBee)
+Options -Indexes
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+AddType font/woff2 .woff2
+ErrorDocument 404 /404.html
+
+# 301 redirects from the previous site's addresses (folder URLs) to the new pages
+RewriteEngine On
+RewriteRule ^real-estate-transactions/?$ /real-estate-transactions.html [R=301,L,NE]
+RewriteRule ^real-estate-tax/?$ /real-estate-tax.html [R=301,L,NE]
+RewriteRule ^real-estate-valuation/?$ /real-estate-valuation.html [R=301,L,NE]
+RewriteRule ^property-disputes/?$ /property-disputes.html [R=301,L,NE]
+RewriteRule ^wills-and-inheritance/?$ /wills-and-inheritance.html [R=301,L,NE]
+RewriteRule ^lasting-power-of-attorney/?$ /lasting-power-of-attorney.html [R=301,L,NE]
+RewriteRule ^notary/?$ /notary.html [R=301,L,NE]
+RewriteRule ^purchase-tax-calculator/?$ /purchase-tax-calculator.html [R=301,L,NE]
+RewriteRule ^knowledge/?$ /knowledge.html [R=301,L,NE]
+RewriteRule ^knowledge/topic/real-estate-transactions/?$ /knowledge.html?topic=real-estate-transactions [R=301,L,NE,QSD]
+RewriteRule ^knowledge/topic/real-estate-tax/?$ /knowledge.html?topic=real-estate-tax [R=301,L,NE,QSD]
+RewriteRule ^knowledge/המדריך-המלא-לרכישת-דירה/?$ /apartment-purchase-guide.html [R=301,L,NE]
+RewriteRule ^knowledge/קניתם-דירה-חדשה-לפני-שמכרתם-את-הישנה/?$ /bought-before-selling.html [R=301,L,NE]
+RewriteRule ^knowledge/רכישת-דירה-יחידה-כמה-מס-רכישה-תשלמו-ומה/?$ /single-apartment-purchase-tax.html [R=301,L,NE]
+RewriteRule ^about/?$ /about.html [R=301,L,NE]
+RewriteRule ^contact/?$ /contact.html [R=301,L,NE]
+RewriteRule ^accessibility/?$ /accessibility.html [R=301,L,NE]
+RewriteRule ^privacy/?$ /privacy.html [R=301,L,NE]
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
