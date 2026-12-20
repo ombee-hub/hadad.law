@@ -3,7 +3,6 @@ Options -Indexes
 AddDefaultCharset UTF-8
 AddType image/webp .webp
 AddType font/woff2 .woff2
-ErrorDocument 404 /404.html
 
 # 301 redirects from the previous site's addresses (folder URLs) to the new pages
 RewriteEngine On
